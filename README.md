@@ -7,7 +7,7 @@
 <p align="center">A simple, offline Windows archive tool by Wadera.</p>
 
 <p align="center">
-  <a href="https://github.com/meeer4304/zext/raw/refs/heads/main/Zext-Setup-1.2.exe"><strong>Download Zext 1.2 for Windows</strong></a>
+  <a href="https://github.com/meeer4304/zext/releases/download/v1.2/Zext-Setup-1.2.exe"><strong>Download Zext 1.2 for Windows</strong></a>
 </p>
 
 Zext creates ZIP archives and extracts ZIP and RAR files. Its compact Explorer actions keep everyday archive work close to your files.
@@ -24,7 +24,7 @@ Zext creates ZIP archives and extracts ZIP and RAR files. Its compact Explorer a
 
 ## Install
 
-1. Download and run [Zext-Setup-1.2.exe](https://github.com/meeer4304/zext/raw/refs/heads/main/Zext-Setup-1.2.exe).
+1. Download and run [Zext-Setup-1.2.exe](https://github.com/meeer4304/zext/releases/download/v1.2/Zext-Setup-1.2.exe).
 2. Choose whether to add Zext to **Open with** and whether to install the nested File Explorer actions.
 3. Finish setup and launch Zext from the Start menu.
 
